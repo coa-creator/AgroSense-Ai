@@ -1,0 +1,7 @@
+project_id = "exkksjkdoqsqqgaimyip"
+
+[functions.generate-recommendation]
+verify_jwt = false
+
+[functions.seed-data]
+verify_jwt = false
